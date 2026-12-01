@@ -127,9 +127,9 @@ export default function TrainingHub() {
         { title: 'Rooftop Safety Procedures', url: '#' }
       ],
       docs: [
-        { title: 'Rooftop Mission Capture v9.8.0', url: 'https://sitesee.atlassian.net/wiki/spaces/CSE/pages/3133407344/How+to+Capture+-+Rooftop+Mission+Capture+v+9.8.0', tag: 'UPDATED' },
-        { title: 'Obstacle Avoidance — MUST READ', url: 'https://sitesee.atlassian.net/wiki/spaces/CSE/pages/3585245186/How+to+Capture+-+Obstacle+Avoidance', tag: 'NEW' },
-        { title: 'Using the Mavic 3 E with Dronelink', url: 'https://sitesee.atlassian.net/wiki/spaces/CSE/pages/3133177936/How+to+Capture+-+Using+the+Mavic+3+E+with+Dronelink', tag: 'UPDATED' },
+        { title: 'Rooftop Mission Capture v9.8.0', url: 'https://sitesee.atlassian.net/servicedesk/customer/portal/2/article/3133407344', tag: 'UPDATED' },
+        { title: 'Obstacle Avoidance — MUST READ', url: 'https://sitesee.atlassian.net/servicedesk/customer/portal/2/article/3585245186', tag: 'NEW' },
+        { title: 'Using the Mavic 3 E with Dronelink', url: 'https://sitesee.atlassian.net/servicedesk/customer/portal/2/article/3133177936', tag: 'UPDATED' },
         { title: 'Rooftop Checklist — Quick Reference', url: createPageUrl('QuickReference'), internal: true }
       ]
     },
@@ -139,9 +139,9 @@ export default function TrainingHub() {
         { title: 'Tower Marking Tutorial', url: '#' }
       ],
       docs: [
-        { title: 'Scanlink Tower v2.1.21', url: 'https://sitesee.atlassian.net/wiki/spaces/CSE/pages/3132915725/How+to+Capture+-+Automatic+Image+Acquisition+Mission+Capture+with+Scanlink+-+Tower+v2.1.21', tag: 'UPDATED' },
-        { title: 'Obstacle Avoidance — MUST READ', url: 'https://sitesee.atlassian.net/wiki/spaces/CSE/pages/3585245186/How+to+Capture+-+Obstacle+Avoidance', tag: 'NEW' },
-        { title: 'Using the Mavic 3 E with Dronelink', url: 'https://sitesee.atlassian.net/wiki/spaces/CSE/pages/3133177936/How+to+Capture+-+Using+the+Mavic+3+E+with+Dronelink', tag: 'UPDATED' },
+        { title: 'Scanlink Tower v2.1.21', url: 'https://sitesee.atlassian.net/servicedesk/customer/portal/2/article/3132915725', tag: 'UPDATED' },
+        { title: 'Obstacle Avoidance — MUST READ', url: 'https://sitesee.atlassian.net/servicedesk/customer/portal/2/article/3585245186', tag: 'NEW' },
+        { title: 'Using the Mavic 3 E with Dronelink', url: 'https://sitesee.atlassian.net/servicedesk/customer/portal/2/article/3133177936', tag: 'UPDATED' },
         { title: 'Tower Checklist — Quick Reference', url: createPageUrl('QuickReference'), internal: true }
       ]
     }
