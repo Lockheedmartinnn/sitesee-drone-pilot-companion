@@ -333,7 +333,8 @@ async function fetchConfluence(base44: any): Promise<{ articles: Article[]; miss
         page_id: id,
         title,
         content,
-        url: `https://${SITE_HOST}/wiki${webui || `/spaces/CSE/pages/${id}`}`,
+        // Link to the customer-portal version so pilots (portal customers) can open it.
+        url: `https://${SITE_HOST}/servicedesk/customer/portal/2/article/${id}`,
         space_key: (String(webui).match(/\/spaces\/([^/]+)\//) || [])[1] || 'CSE',
         source_updated: updated,
       });
