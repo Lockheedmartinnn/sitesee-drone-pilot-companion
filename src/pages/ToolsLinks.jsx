@@ -45,35 +45,35 @@ const LINKS = [
         icon: BookOpen,
         title: "How to Capture — Obstacle Avoidance (NEW)",
         description: "MUST READ — OA limitations, thin objects, MSA above powerlines",
-        url: "https://sitesee.atlassian.net/wiki/spaces/CSE/pages/3585245186/How+to+Capture+-+Obstacle+Avoidance",
+        url: "https://sitesee.atlassian.net/servicedesk/customer/portal/2/article/3585245186",
         color: "text-red-400 bg-red-500/20"
       },
       {
         icon: BookOpen,
         title: "How to Capture — Mavic 3 E with Dronelink",
         description: "Updated: OA setup + compass/IMU/gimbal/vision calibration guides",
-        url: "https://sitesee.atlassian.net/wiki/spaces/CSE/pages/3133177936/How+to+Capture+-+Using+the+Mavic+3+E+with+Dronelink",
+        url: "https://sitesee.atlassian.net/servicedesk/customer/portal/2/article/3133177936",
         color: "text-blue-400 bg-blue-500/20"
       },
       {
         icon: BookOpen,
         title: "How to Capture — Rooftop Mission v9.8.0",
         description: "Updated: MSA, obstacles & flight path review before flight",
-        url: "https://sitesee.atlassian.net/wiki/spaces/CSE/pages/3133407344/How+to+Capture+-+Rooftop+Mission+Capture+v+9.8.0",
+        url: "https://sitesee.atlassian.net/servicedesk/customer/portal/2/article/3133407344",
         color: "text-emerald-400 bg-emerald-500/20"
       },
       {
         icon: BookOpen,
         title: "How to Capture — Scanlink Tower (v2.1.21)",
         description: "Updated: MSA above powerlines, obstacle marking & flight plan review",
-        url: "https://sitesee.atlassian.net/wiki/spaces/CSE/pages/3132915725/How+to+Capture+-+Automatic+Image+Acquisition+Mission+Capture+with+Scanlink+-+Tower+v2.1.21",
+        url: "https://sitesee.atlassian.net/servicedesk/customer/portal/2/article/3132915725",
         color: "text-cyan-400 bg-cyan-500/20"
       },
       {
         icon: Settings,
         title: "Web Portal Guide",
         description: "Portal documentation and user guides (Confluence)",
-        url: "https://sitesee.atlassian.net/wiki/spaces/CSE/pages/3132981249/SiteSee+Web+Portal+Legacy",
+        url: "https://sitesee.atlassian.net/servicedesk/customer/portal/2/article/3132981249",
         color: "text-violet-400 bg-violet-500/20"
       },
       {
